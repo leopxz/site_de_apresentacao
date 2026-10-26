@@ -25,4 +25,4 @@ Site pessoal com os meus projetos, certificados e trajetória em **automação i
 - **Swiper**: componentes deslizantes
 - **Google Fonts**: Roboto, Poppins e Raleway
 
-## 📁 Estrutura
+
