@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Leonardo Paixão</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <meta name="description" content="Leonardo Paixão — automação inteligente, análise de dados e inteligência artificial. Portfólio de projetos e certificados.">
+  <meta name="keywords" content="automação, python, power bi, power platform, análise de dados, inteligência artificial, recife">
+  <meta name="theme-color" content="#0a0a0a">
 
   <!-- Favicons -->
   <link href="assets/img/logo.png" rel="icon">
@@ -15,109 +16,272 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  
 </head>
 
 <body class="index-page">
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+  <!-- Header -->
+  <header id="header" class="header sticky-top">
+    <div class="header-bar">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center">
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <img src="assets/img/logo.png" alt="" data-aos="fade-in" class="logo">
-    
-      </a>
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+          <img src="assets/img/logo.png" alt="Leonardo Paixão" class="logo">
+        </a>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#about" class="active">Sobre<br></a></li>
-          <li><a href="#services">Projetos</a></li>
-          <li><a href="#certificates">Certificados</a></li>
-          <li><a href="#faq">Dúvidas</a></li>
-          <li><a href="#contact">Contatos</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#about" class="active">Sobre</a></li>
+            <li><a href="#trajetoria">Trajetória</a></li>
+            <li><a href="#services">Projetos</a></li>
+            <li><a href="#certificates">Certificados</a></li>
+            <li><a href="#faq">Dúvidas</a></li>
+            <li><a href="#contact">Contatos</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+        <a href="#contact" class="btn-neon btn-header d-none d-sm-inline-flex">Contato</a>
+      </div>
+    </div>
+
+    <!-- Faixa rolante -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="hl">Automação de processos</span><span class="dot">◆</span>
+        <span>Análise de dados</span><span class="dot">◆</span>
+        <span class="hl">Inteligência artificial</span><span class="dot">◆</span>
+        <span>Python</span><span class="dot">◆</span>
+        <span class="hl">FastAPI</span><span class="dot">◆</span>
+        <span class="hl">Power BI</span><span class="dot">◆</span>
+        <span>Power Platform</span><span class="dot">◆</span>
+        <span class="hl">Machine learning</span><span class="dot">◆</span>
+        <span>SQL</span><span class="dot">◆</span>
+        <!-- duplicado para o loop contínuo -->
+        <span class="hl">Automação de processos</span><span class="dot">◆</span>
+        <span>Análise de dados</span><span class="dot">◆</span>
+        <span class="hl">Inteligência artificial</span><span class="dot">◆</span>
+        <span>Python</span><span class="dot">◆</span>
+        <span class="hl">FastAPI</span><span class="dot">◆</span>
+        <span class="hl">Power BI</span><span class="dot">◆</span>
+        <span>Power Platform</span><span class="dot">◆</span>
+        <span class="hl">Machine learning</span><span class="dot">◆</span>
+        <span>SQL</span><span class="dot">◆</span>
+      </div>
     </div>
   </header>
 
-
   <main class="main">
-  
+
     <!-- Hero Section -->
-   <section id="hero" class="hero section">
+    <section id="hero" class="hero section">
 
-  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/capa-video.jpg">
-    <source src="assets/img/5.mp4" type="video/mp4">
-    Seu navegador não suporta vídeo em HTML5.
-  </video>
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/capa-video.jpg">
+        <source src="assets/img/5.mp4" type="video/mp4">
+        Seu navegador não suporta vídeo em HTML5.
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="grid-bg grid-animated"></div>
+      <div class="glow-blob blob-1"></div>
+      <div class="glow-blob blob-2"></div>
 
-  <div class="container">
-    <div class="row justify-content-center" data-aos="zoom-out">
-      <div class="col-xl-7 col-lg-9 text-center">
-        <h1>Automação Inteligente <br> & Solução em Dados</h1>
-        <p>Transformando processos em soluções inteligentes com tecnologia.</p>
+      <div class="container">
+        <div class="row justify-content-center" data-aos="zoom-out">
+          <div class="col-xl-9 col-lg-10 text-center">
+            <span class="kicker"><span class="live-dot"></span> Sistema online · Recife/PE</span>
+            <h1 class="glitch">Automação Inteligente <br> & Solução em Dados</h1>
+            <p class="hero-sub"><span data-typewriter>Transformando processos em soluções inteligentes com tecnologia.</span><span class="caret" aria-hidden="true"></span></p>
+
+            <ul class="hero-checks">
+              <li><i class="bi bi-check-lg"></i> Automação de processos</li>
+              <li><i class="bi bi-check-lg"></i> Análise de dados & Agentes de IA </li>
+              <li><i class="bi bi-check-lg"></i> Inteligência artificial aplicada</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-actions" data-aos="zoom-out" data-aos-delay="100">
+          <a href="#about" class="btn-neon">Conheça-me 👻</a>
+          <a href="#services" class="btn-ghost">Ver projetos <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="status-box">
+            <div><b>STATUS:</b> ATIVO</div>
+            <div><b>BASE:</b> RECIFE/PE</div>
+            <div><b>STACK:</b> PYTHON · AUTOMAÇÃO </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="text-center" data-aos="zoom-out" data-aos-delay="100">
-      <a href="#about" class="btn-main">Conheça-me 👻</a>
-    </div>
-  </div>
 
     </section><!-- /Hero Section -->
 
     <!-- About Section -->
     <section id="about" class="about section">
+      <div class="grid-bg"></div>
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>SOBRE MIM <br><br></h2>
-        <div class="profile-container">
-          <img src="assets/img/foto1.jpeg" alt="Foto de Leonardo" class="profile-pic">
-      </div><br><br><br>
-        
-       <p>Olá! Sou Leonardo Paixão, tenho 31 anos e moro em Recife, Pernambuco. Sou apaixonado por tecnologia e inovação, com foco em automação de processos, análise de dados e inteligência artificial. Sou formado em Análise e Desenvolvimento de Sistemas e venho construindo minha carreira desenvolvendo soluções tecnológicas que ajudam a resolver problemas reais e melhorar processos.</p>
-
-<p>Atualmente atuo como Especialista de Suporte à Automação na FSBR, trabalhando com tecnologias do ecossistema Microsoft e soluções voltadas para automação de processos, inteligência artificial e melhoria de eficiência operacional. No meu dia a dia, busco transformar desafios técnicos em soluções práticas que otimizam fluxos de trabalho e apoiam a tomada de decisão.</p>
-
-<p>Tenho experiência com ferramentas e linguagens como Python, SQL, Power BI e tecnologias voltadas para automação e análise de dados. Ao longo da minha jornada também desenvolvi projetos acadêmicos e pessoais envolvendo análise de dados, machine learning e automação.</p>
-
-<p>Sou uma pessoa curiosa e orientada ao aprendizado contínuo, sempre buscando explorar novas tecnologias e formas de aplicar inovação para resolver problemas reais.</p>
-
-<p>Fora da tecnologia, gosto de manter uma rotina ativa. Pratico corrida, ciclismo e atualmente treino Muay Thai, atividades que me ajudam a manter disciplina, foco e equilíbrio entre vida pessoal e profissional.</p>
+        <span class="kicker">// 01 — Quem sou</span>
+        <h2 class="glitch">Sobre mim</h2>
       </div><!-- End Section Title -->
 
-      <!--Section Linguagem & Ferramentas -->
-      <section id="skills" class="skills-section">
-        <h2 align="center">FERRAMENTAS &<br> LINGUAGENS</h2><br><br>
-        <p align="center">
-            
-                <img src="https://skillicons.dev/icons?i=git,github,python,flask,bootstrap,figma,mongodb" /><br>
-                <img src="https://skillicons.dev/icons?i=django,html,css,javascript,mysql,sqlite" /><br>
-                <img src="https://skillicons.dev/icons?i=postgres,azure,aws,vscode,postman" /><br>
-            </a>
-        </p>
-<br><br>
-   
+      <div class="container">
+        <div class="row gy-5 align-items-center">
+
+          <div class="col-lg-4 text-center" data-aos="fade-right">
+            <div class="profile-container">
+              <img src="assets/img/foto1.png" alt="Foto de Leonardo" class="profile-pic">
+            </div>
+            <div class="profile-tag">
+              <span class="live-dot"></span> Leonardo Paixão
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-left">
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span></span><span></span><span></span>
+                <em>leonardo@paixão: ~/sobre</em>
+              </div>
+              <div class="terminal-body">
+                <p class="prompt">$ cat sobre.txt</p>
+
+                <p>Olá! Sou Leonardo Paixão, tenho 32 anos e moro em Recife, Pernambuco. Sou formado em Análise e Desenvolvimento de Sistemas e trabalho onde automação de processos, dados e inteligência artificial se encontram: pego tarefas repetitivas e transformo em fluxos confiáveis, monitorados e fáceis de manter.</p>
+
+                <p>Atualmente atuo como Especialista de Suporte à Automação na FSBR. No dia a dia desenvolvo automações em Python que rodam de forma agendada, integram sistemas e enviam relatórios e alertas por e-mail. Também trabalho com o ecossistema Microsoft (Power Automate, Copilot Studio e Power BI) e mantenho aplicações web em PHP e MySQL.</p>
+
+                <p>Meu projeto principal hoje é a <span class="hl">Torre de Controle</span>, uma plataforma para monitorar automações feita com FastAPI, PostgreSQL e um painel web em Jinja2 + HTMX, que roda como serviço e avisa quando algum robô falha. Nessa jornada passei a usar Docker e Docker Compose, o uv para gerenciar projetos Python, o n8n para orquestrar fluxos e o Automation Anywhere para RPA.</p>
+
+                <p>Em inteligência artificial, construo agentes com memória, RAG e MCP, como o <span class="hl">Banco Jangada</span>, um assistente financeiro em chat ligado a dados de open finance em sandbox, e testo modelos locais com Ollama. Antes disso, desenvolvi projetos de análise de dados e machine learning com Dash, Plotly, Streamlit e AWS SageMaker.</p>
+
+                <p>Sou curioso e gosto de aprender fazendo: cada ferramenta nova que entra no meu repertório vem de um problema real que precisei resolver.</p>
+
+                <p>Fora da tecnologia, gosto de manter uma rotina ativa. Pratico corrida, ciclismo e atualmente treino Muay Thai, atividades que me ajudam a manter disciplina, foco e equilíbrio entre vida pessoal e profissional.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Ferramentas & Linguagens -->
+        <div id="skills" class="skills-block" data-aos="fade-up">
+          <h3 class="block-title">Ferramentas &amp; Linguagens</h3>
+          <div class="skills-card">
+            <img src="https://skillicons.dev/icons?i=git,github,python,flask,bootstrap,figma,mongodb" alt="Git, GitHub, Python, Flask, Bootstrap, Figma, MongoDB" loading="lazy">
+            <img src="https://skillicons.dev/icons?i=django,html,css,javascript,mysql,sqlite" alt="Django, HTML, CSS, JavaScript, MySQL, SQLite" loading="lazy">
+            <img src="https://skillicons.dev/icons?i=postgres,fastapi,docker,azure,aws,vscode,postman" alt="PostgreSQL, FastAPI, Docker, Azure, AWS, VS Code, Postman" loading="lazy">
+
+            <div class="chip-group">
+              <h4>Automação &amp; RPA</h4>
+              <div class="chips">
+                <span>Power Automate</span>
+                <span>Power Platform</span>
+                <span>Copilot Studio</span>
+                <span>Automation Anywhere</span>
+                <span>n8n</span>
+              </div>
+            </div>
+
+            <div class="chip-group">
+              <h4>Backend &amp; Infra</h4>
+              <div class="chips">
+                <span>FastAPI</span>
+                <span>Jinja2</span>
+                <span>HTMX</span>
+                <span>Pydantic</span>
+                <span>uv</span>
+                <span>Docker Compose</span>
+                <span>SQL</span>
+              </div>
+            </div>
+
+            <div class="chip-group">
+              <h4>IA &amp; Dados</h4>
+              <div class="chips">
+                <span>Agentes de IA</span>
+                <span>RAG</span>
+                <span>MCP</span>
+                <span>Ollama</span>
+                <span>Power BI</span>
+                <span>Machine Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Trajetória (linha do tempo) -->
+    <section id="trajetoria" class="timeline-section section section-violet">
+      <div class="grid-bg"></div>
+      <div class="glow-blob blob-3"></div>
+
+      <div class="container section-title" data-aos="fade-up">
+        <span class="kicker">// 02 — Linha do tempo</span>
+        <h2 class="glitch">Trajetória</h2>
+      </div>
+
+      <div class="container">
+        <div class="timeline">
+
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-card">
+              <h3>Início</h3>
+              <p>Primeiros passos na TI pelo suporte técnico, resolvendo problemas reais no dia a dia.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="timeline-card">
+              <h3>2024</h3>
+              <p>Formado em Análise e Desenvolvimento de Sistemas.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-card">
+              <h3>Projetos</h3>
+              <p>Projetos acadêmicos e pessoais com análise de dados, machine learning e automação.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="timeline-card">
+              <h3>Hoje</h3>
+              <p>Especialista de Suporte à Automação na FSBR, com ecossistema Microsoft, automação e IA.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-card">
+              <h3>Próximo</h3>
+              <p>Em preparação para a certificação Automation Anywhere Advanced RPA Professional.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- /Trajetória -->
 
     <!-- Services Section -->
-    <section id="services" class="services section light-background">
+    <section id="services" class="services section">
+      <div class="grid-bg"></div>
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Projetos</h2>
+        <span class="kicker">// 03 — Arsenal</span>
+        <h2 class="glitch">Projetos</h2>
         <p>Projetos criados por mim e participação como colaborador.</p>
       </div><!-- End Section Title -->
 
@@ -126,216 +290,291 @@
         <div class="row gy-4">
 
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-item item-cyan position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,521.0016835830174C376.1290562159157,517.8887921683347,466.0731472004068,529.7835943286574,510.70327084640275,468.03025145048787C554.3714126377745,407.6079735673963,508.03601936045806,328.9844924480964,491.2728898941984,256.3432110539036C474.5976632858925,184.082847569629,479.9380746630129,96.60480741107993,416.23090153303,58.64404602377083C348.86323505073057,18.502131276798302,261.93793281208167,40.57373210992963,193.5410806939664,78.93577620505333C130.42746243093433,114.334589627462,98.30271207620316,179.96522072025542,76.75703585869454,249.04625023123273C51.97151888228291,328.5150500222984,13.704378332031375,421.85034740162234,66.52175969318436,486.19268352777647C119.04800174914682,550.1803526380478,217.28368757567262,524.383925680826,300,521.0016835830174"></path>
-                </svg>
-                <i class="bi bi-activity"></i>
+            <div class="project-card featured">
+              <div class="project-head">
+                <span>// PROJETO 01</span>
+                <span class="project-tag">Automação &amp; Backend</span>
               </div>
-                <h3>Painel de Análise de Doenças Cardíacas</h3>
-              </a>
-              <p>Nesse projeto você vai encontrar um repositório do Painel de Análise de Doenças Cardíacas! Este painel é construído usando as bibliotecas Dash e Plotly em Python, com o objetivo de explorar e visualizar conjuntos de dados relacionados à análise de doenças cardíacas.</p>
-              <br><h3>Aplicação Web</h3>  
-              <a href="https://github.com/leopxz/ProjetoDataScience" class="btn-project">Ver Projeto</a>
+              <div class="project-icon"><i class="bi bi-speedometer2"></i></div>
+              <h3>Torre de Controle</h3>
+              <p>Plataforma para monitorar automações e robôs: cada execução é registrada numa API em FastAPI com PostgreSQL, um painel web em Jinja2 + HTMX mostra o status de tudo em tempo real e um vigia envia alertas por e-mail quando algo falha ou deixa de rodar na janela prevista. Roda como serviço do Windows.</p>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/torre-de-controle" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
             </div>
           </div><!-- End Service Item -->
 
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item item-orange position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,582.0697525312426C382.5290701553225,586.8405444964366,449.9789794690241,525.3245884688669,502.5850820975895,461.55621195738473C556.606425686781,396.0723002908107,615.8543463187945,314.28637112970534,586.6730223649479,234.56875336149918C558.9533121215079,158.8439757836574,454.9685369536778,164.00468322053177,381.49747125262974,130.76875717737553C312.15926192815925,99.40240125094834,248.97055460311594,18.661163978235184,179.8680185752513,50.54337015887873C110.5421016452524,82.52863877960104,119.82277516462835,180.83849132639028,109.12597500060166,256.43424936330496C100.08760227029461,320.3096726198365,92.17705696193138,384.0621239912766,124.79988738764834,439.7174275375508C164.83382741302287,508.01625554203684,220.96474134820875,577.5009287672846,300,582.0697525312426"></path>
-                </svg>
-                <i class="bi bi-broadcast"></i>
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 02</span>
+                <span class="project-tag">Agente de IA</span>
               </div>
-                <h3>Controle de Volume com Detecção de Movimento</h3>
-              </a>
-              <p>Este projeto utiliza Python para controlar o volume do computador com base na detecção dos movimentos do polegar, proporcionando uma maneira intuitiva e eficiente de ajustar o volume apenas com gestos.</p>
-              <h3>Inteligência Artificial</h3>
-              <a href="https://github.com/leopxz/IA-reconhecimento-das-maos" class="btn-project">Ver Projeto</a>
+              <div class="project-icon"><i class="bi bi-robot"></i></div>
+              <h3>Banco Jangada</h3>
+              <p>Assistente financeiro em formato de chat para um banco fictício, usando MCP para conectar a IA a dados de open finance em sandbox (Pluggy e Plaid). Projeto entregue no bootcamp Bradesco – Agentes de IA do Zero à Prática, com o app publicado no Lovable.</p>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/banco-jangada" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+                <a href="https://banco-jangada.lovable.app" class="btn-ghost" target="_blank" rel="noopener">Ver app <i class="bi bi-box-arrow-up-right"></i></a>
+              </div>
             </div>
           </div><!-- End Service Item -->
 
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item item-teal position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
-                </svg>
-                <i class="bi bi-easel"></i>
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 03</span>
+                <span class="project-tag">Machine Learning</span>
               </div>
-                <h3>Dashboard de Análise de Vendas com Parâmetros</h3>
-              </a>
+              <div class="project-icon"><i class="bi bi-shield-check"></i></div>
+              <h3>Detecção de Fraude em Cartões</h3>
+              <p>Notebook em Python (Google Colab) que analisa transações de cartão de crédito e aplica machine learning para identificar operações suspeitas. Desafio final de um curso da DIO, entregue em repositório público.</p>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/Detec-o_fraude" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 04</span>
+                <span class="project-tag">Aplicação Web</span>
+              </div>
+              <div class="project-icon"><i class="bi bi-activity"></i></div>
+              <h3>Painel de Análise de Doenças Cardíacas</h3>
+              <p>Nesse projeto você vai encontrar um repositório do Painel de Análise de Doenças Cardíacas! Este painel é construído usando as bibliotecas Dash e Plotly em Python, com o objetivo de explorar e visualizar conjuntos de dados relacionados à análise de doenças cardíacas.</p>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/ProjetoDataScience" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 05</span>
+                <span class="project-tag">Inteligência Artificial</span>
+              </div>
+              <div class="project-icon"><i class="bi bi-broadcast"></i></div>
+              <h3>Controle de Volume com Detecção de Movimento</h3>
+              <p>Este projeto utiliza Python para controlar o volume do computador com base na detecção dos movimentos do polegar, proporcionando uma maneira intuitiva e eficiente de ajustar o volume apenas com gestos.</p>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/IA-reconhecimento-das-maos" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 06</span>
+                <span class="project-tag">Power BI</span>
+              </div>
+              <div class="project-icon"><i class="bi bi-easel"></i></div>
+              <h3>Dashboard de Análise de Vendas com Parâmetros</h3>
               <p>Este repositório foi criado utilizando o Power BI, com o objetivo de fornecer uma visão abrangente de um conjunto de dados, permitindo uma análise fácil e eficiente por meio de gráficos, filtros de parâmetros e visualizações interativas.</p>
-              <br><h3>Power BI</h3>
-              <a href="https://github.com/leopxz/relatorio-com-parametro" class="btn-project">Ver Projeto</a>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/relatorio-com-parametro" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
             </div>
           </div><!-- End Service Item -->
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="service-item item-red position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,503.46388370962813C374.79870501325706,506.71871716319447,464.8034551963731,527.1746412648533,510.4981551193396,467.86667711651364C555.9287308511215,408.9015244558933,512.6030010748507,327.5744911775523,490.211057578863,256.5855673507754C471.097692560561,195.9906835881958,447.69079081568157,138.11976852964426,395.19560036434837,102.3242989838813C329.3053358748298,57.3949838291264,248.02791733380457,8.279543830951368,175.87071277845988,42.242879143198664C103.41431057327972,76.34704239035025,93.79494320519305,170.9812938413882,81.28167332365135,250.07896920659033C70.17666984294237,320.27484674793965,64.84698225790005,396.69656628748305,111.28512138212992,450.4950937839243C156.20124167950087,502.5303643271138,231.32542653798444,500.4755392045468,300,503.46388370962813"></path>
-                </svg>
-                <i class="bi bi-bounding-box-circles"></i>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 07</span>
+                <span class="project-tag">Aplicação Web</span>
               </div>
-                <h3>Gerenciamento de dados em grandes volumes</h3>
-              </a>
+              <div class="project-icon"><i class="bi bi-bounding-box-circles"></i></div>
+              <h3>Gerenciamento de dados em grandes volumes</h3>
               <p>Nesse projeto você vai encontrar um sistema de gerenciamento e automatização de processos e análise de dados. Este projeto é construído usando as bibliotecas Streamlit e Plotly em Python, com o objetivo de gerenciar e visualizar os dados em grande escala.</p>
-              <h3>Aplicação Web</h3>
-              <a href="https://github.com/leopxz/ProjetoLafepe" class="btn-project">Ver Projeto</a>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/ProjetoLafepe" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
             </div>
           </div><!-- End Service Item -->
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-            <div class="service-item item-indigo position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,532.3542879108572C369.38199826031484,532.3153073249985,429.10787420159085,491.63046689027357,474.5244479745417,439.17860296908856C522.8885846962883,383.3225815378663,569.1668002868075,314.3205725914397,550.7432151929288,242.7694973846089C532.6665558377875,172.5657663291529,456.2379748765914,142.6223662098291,390.3689995646985,112.34683881706744C326.66090330228417,83.06452184765237,258.84405631176094,53.51806209861945,193.32584062364296,78.48882559362697C121.61183558270385,105.82097193414197,62.805066853699245,167.19869350419734,48.57481801355237,242.6138429142374C34.843463184063346,315.3850353017275,76.69343916112496,383.4422959591041,125.22947124332185,439.3748458443577C170.7312796277747,491.8107796887764,230.57421082200815,532.3932930995766,300,532.3542879108572"></path>
-                </svg>
-                <i class="bi bi-calendar4-week icon"></i>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 08</span>
+                <span class="project-tag">Aplicativo Desktop</span>
               </div>
-                <h3>Sistema Bancário em POO e com Tkinter</h3>
-              </a>
+              <div class="project-icon"><i class="bi bi-calendar4-week"></i></div>
+              <h3>Sistema Bancário em POO e com Tkinter</h3>
               <p>Este projeto consiste em uma aplicação web CRUD (Create, Read, Update, Delete) construída com o framework Flask e conectada a um banco de dados MongoDB via MongoDB Atlas. A aplicação permite gerenciar cadastros de funcionários, possibilitando a criação, visualização, atualização e exclusão de registros.</p>
-              <h3>Aplicativo Desktop</h3>
-              <a href="https://github.com/leopxz/sistema_bancario" class="btn-project">Ver Projeto</a>
-              
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-            <div class="service-item item-pink position-relative">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,566.797414625762C385.7384707136149,576.1784315230908,478.7894351017131,552.8928747891023,531.9192734346935,484.94944893311C584.6109503024035,417.5663521118492,582.489472248146,322.67544863468447,553.9536738515405,242.03673114598146C529.1557734026468,171.96086150256528,465.24506316201064,127.66468636344209,395.9583748389544,100.7403814666027C334.2173773831606,76.7482773500951,269.4350130405921,84.62216499799875,207.1952322260088,107.2889140133804C132.92018162631612,134.33871894543012,41.79353780512637,160.00259165414826,22.644507872594943,236.69541883565114C3.319112789854554,314.0945973066697,72.72355303640163,379.243833228382,124.04198916343866,440.3218312028393C172.9286146004772,498.5055451809895,224.45579914871206,558.5317968840102,300,566.797414625762"></path>
-                </svg>
-                <i class="bi bi-chat-square-text"></i>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/sistema_bancario" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
               </div>
-                <h3>Machine Learning com AWS SageMaker Canvas</h3>
-              </a>
-              <p>Este projeto de Machine Learning foi desenvolvido utilizando a plataforma AWS SageMaker Canvas, que permite criar modelos de aprendizado de máquina sem a necessidade de codificação. O objetivo deste projeto foi prever a demanda de produtos em estoque com base em um conjunto de dados fornecido.</p>
-              <h3>Machine Learning</h3>
-              <a href="https://github.com/leopxz/AWS_Sagemake_Canvas" class="btn-project">Ver Projeto</a>
             </div>
           </div><!-- End Service Item -->
 
-          <p>Para mais projetos, acesse meu Github. 
-            <br> <a href="https://github.com/leopxz" class="btn-github" target="_blank">Github</a></p>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-card">
+              <div class="project-head">
+                <span>// PROJETO 09</span>
+                <span class="project-tag">Machine Learning</span>
+              </div>
+              <div class="project-icon"><i class="bi bi-chat-square-text"></i></div>
+              <h3>Machine Learning com AWS SageMaker Canvas</h3>
+              <p>Este projeto de Machine Learning foi desenvolvido utilizando a plataforma AWS SageMaker Canvas, que permite criar modelos de aprendizado de máquina sem a necessidade de codificação. O objetivo deste projeto foi prever a demanda de produtos em estoque com base em um conjunto de dados fornecido.</p>
+              <div class="project-links">
+                <a href="https://github.com/leopxz/AWS_Sagemake_Canvas" class="btn-ghost" target="_blank" rel="noopener">Ver projeto <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+        <div class="more-cta" data-aos="fade-up">
+          <p>Para mais projetos, acesse meu GitHub.</p>
+          <a href="https://github.com/leopxz" class="btn-neon" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
         </div>
 
       </div>
 
     </section><!-- /Services Section -->
-    <section id="certificates" class="certificates section"></section>
-    <div class="container section-title" data-aos="fade-up">
-      <br>
-      <h2>CERTIFICADOS</h2><br>
-    </div>
-      <div class="certificates-grid">
-          <!-- Certificado 01 -->
-          <div class="certificate-card">
-              <a href="assets/img/certificados/c1.png" target="_blank">
-                  <img src="assets/img/certificados/c1.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Engenharia de Dados com python</p>
-              <a href="https://drive.google.com/file/d/1rl6VthIwNimRVMTTnXWvWl_cNT0FzTW3/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
 
-           <!-- Certificado 02 -->
-          <div class="certificate-card">
-              <a href="assets/img/certificados/c11.png" target="_blank">
-                  <img src="assets/img/certificados/c11.png" alt="Certificado 2" class="certificate-img">
-              </a>
-              <p>Certificação Microsoft: Fundamentals Power Platform</p>
-              <a href="https://drive.google.com/file/d/1lt2hnnRmXwBcpVmBJH3Rof5_S46vXqQI/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-         
-          <!-- Certificado 03 -->
-          <div class="certificate-card">
-              <a href="assets/img/certificados/c2.png" target="_blank">
-                  <img src="assets/img/certificados/c2.png" alt="Certificado 2" class="certificate-img">
-              </a>
-              <p>Aplicações praticas da IA</p>
-              <a href="https://drive.google.com/file/d/1lt2hnnRmXwBcpVmBJH3Rof5_S46vXqQI/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-           
-           <!-- Certificado 04 -->
-           <div class="certificate-card">
-              <a href="assets/img/certificados/c5.png" target="_blank">
-                  <img src="assets/img/certificados/c5.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Formação Power BI Analyst</p>
-              <a href="https://drive.google.com/file/d/1ne3Twxl1TfpjLQm13zCnq3_1WyxUf3Lg/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-           <!-- Certificado 05 -->
-           <div class="certificate-card">
-              <a href="assets/img/certificados/c6.png" target="_blank">
-                  <img src="assets/img/certificados/c6.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Conhecendo seu propósito de carreira</p>
-              <a href="https://drive.google.com/file/d/1JvDVbb_50uQflJCgMeuMZ9KhzO9IEFl2/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-            <!-- Certificado 06 -->
-            <div class="certificate-card">
-              <a href="assets/img/certificados/c7.png" target="_blank">
-                  <img src="assets/img/certificados/c7.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Fundamentos de Machine Learning</p>
-              <a href="https://drive.google.com/file/d/1cXXGaJc6N0FraFoVkEKX-gYVLYXmBTS9/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-            <!-- Certificado 07 -->
-            <div class="certificate-card">
-              <a href="assets/img/certificados/c8.png" target="_blank">
-                  <img src="assets/img/certificados/c8.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Programação e Pensamento Computacional</p>
-              <a href="https://drive.google.com/file/d/1P_CwzZE66iRzdCn7GQHKSTK5oB2BxljV/view?usp=drive_link" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-            <!-- Certificado 08 -->
-            <div class="certificate-card">
-              <a href="assets/img/certificados/c9.png" target="_blank">
-                  <img src="assets/img/certificados/c9.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Análise de Dados com Power BI com a Suzano</p>
-              <a href="https://drive.google.com/file/d/1FtgNdlhuJWK5e8DOeEP2YnzEQiCr9hJO/view?usp=sharing" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
-            <!-- Certificado 09 -->
-            <div class="certificate-card">
-              <a href="assets/img/certificados/c10.png" target="_blank">
-                  <img src="assets/img/certificados/c10.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Criando um Pacote de Processamento de imagens com Python</p>
-              <a href="https://drive.google.com/file/d/1Zcdp907wMJiO_qEIzCsQhvYIUA0dj2rE/view?usp=sharing" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates section section-violet">
+      <div class="grid-bg"></div>
 
-           <!-- Certificado 10 -->
-            <div class="certificate-card">
-              <a href="assets/img/certificados/c12.png" target="_blank">
-                  <img src="assets/img/certificados/c12.png" alt="Certificado 1" class="certificate-img">
-              </a>
-              <p>Trabalhando com Ambientes no Microsoft Copilot Studio</p>
-              <a href="https://drive.google.com/open?id=1WK0xSDwvA-YTnWBif-C_EpEZftbvW8RG&usp=drive_copy" class="btn-project" target="_blank">Ver no Google Drive</a>
-          </div>
+      <div class="container section-title" data-aos="fade-up">
+        <span class="kicker">// 04 — Conhecimento validado</span>
+        <h2 class="glitch">Certificados</h2>
       </div>
-      <br>
-      <p>Para mais certificados acesso meu Drive.</p>
-        <div class="btn-drive">
-          <a href="https://drive.google.com/drive/folders/1K7OHnc16qL06YRMtcn2TOxijVz6Kyvxh" class="btn-project" target="_blank">Google Drive</a>
+
+      <div class="container">
+        <div class="certificates-grid">
+
+          <!-- Certificado novo: Automation Anywhere Career Quest -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c14.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c14.png" alt="Selo Automation Anywhere Desenvolvedor de Automação Iniciante" class="certificate-img" loading="lazy">
+            </a>
+            <p>Automation Anywhere: Automation Developer Career Quest – Desenvolvedor de Automação (Iniciante)</p>
+            <!-- TROCAR pelo link do certificado no Drive -->
+            <a href="https://drive.google.com/file/d/11GlBWgKAN_thNN1-CtbC07h1oTHsn3MB/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado novo: Bradesco Agentes de IA -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c15.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c15.png" alt="Certificado Bradesco Agentes de IA do Zero à Prática" class="certificate-img" loading="lazy">
+            </a>
+            <p>Bradesco – Agentes de IA do Zero à Prática</p>
+            <!-- TROCAR pelo link do certificado no Drive -->
+            <a href="https://drive.google.com/file/d/1Y96sEC6dcRhvHbtTo_RgJSM8HHmPgq6x/view?usp=sharing" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 01 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c1.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c1.png" alt="Certificado Engenharia de Dados com Python" class="certificate-img" loading="lazy">
+            </a>
+            <p>Engenharia de Dados com Python</p>
+            <a href="https://drive.google.com/file/d/1rl6VthIwNimRVMTTnXWvWl_cNT0FzTW3/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 02 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c11.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c11.png" alt="Certificação Microsoft Fundamentals Power Platform" class="certificate-img" loading="lazy">
+            </a>
+            <p>Certificação Microsoft: Fundamentals Power Platform</p>
+            <a href="https://drive.google.com/file/d/1lt2hnnRmXwBcpVmBJH3Rof5_S46vXqQI/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 03 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c2.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c2.png" alt="Certificado Aplicações práticas da IA" class="certificate-img" loading="lazy">
+            </a>
+            <p>Aplicações práticas da IA</p>
+            <a href="https://drive.google.com/file/d/1lt2hnnRmXwBcpVmBJH3Rof5_S46vXqQI/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 04 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c5.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c5.png" alt="Certificado Formação Power BI Analyst" class="certificate-img" loading="lazy">
+            </a>
+            <p>Formação Power BI Analyst</p>
+            <a href="https://drive.google.com/file/d/1ne3Twxl1TfpjLQm13zCnq3_1WyxUf3Lg/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 05 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c6.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c6.png" alt="Certificado Conhecendo seu propósito de carreira" class="certificate-img" loading="lazy">
+            </a>
+            <p>Conhecendo seu propósito de carreira</p>
+            <a href="https://drive.google.com/file/d/1JvDVbb_50uQflJCgMeuMZ9KhzO9IEFl2/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 06 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c7.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c7.png" alt="Certificado Fundamentos de Machine Learning" class="certificate-img" loading="lazy">
+            </a>
+            <p>Fundamentos de Machine Learning</p>
+            <a href="https://drive.google.com/file/d/1cXXGaJc6N0FraFoVkEKX-gYVLYXmBTS9/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 07 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c8.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c8.png" alt="Certificado Programação e Pensamento Computacional" class="certificate-img" loading="lazy">
+            </a>
+            <p>Programação e Pensamento Computacional</p>
+            <a href="https://drive.google.com/file/d/1P_CwzZE66iRzdCn7GQHKSTK5oB2BxljV/view?usp=drive_link" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 08 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c9.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c9.png" alt="Certificado Análise de Dados com Power BI com a Suzano" class="certificate-img" loading="lazy">
+            </a>
+            <p>Análise de Dados com Power BI com a Suzano</p>
+            <a href="https://drive.google.com/file/d/1FtgNdlhuJWK5e8DOeEP2YnzEQiCr9hJO/view?usp=sharing" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 09 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c10.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c10.png" alt="Certificado Criando um Pacote de Processamento de Imagens com Python" class="certificate-img" loading="lazy">
+            </a>
+            <p>Criando um Pacote de Processamento de imagens com Python</p>
+            <a href="https://drive.google.com/file/d/1Zcdp907wMJiO_qEIzCsQhvYIUA0dj2rE/view?usp=sharing" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
+
+          <!-- Certificado 10 -->
+          <div class="certificate-card" data-aos="fade-up">
+            <a href="assets/img/certificados/c12.png" target="_blank" rel="noopener">
+              <img src="assets/img/certificados/c12.png" alt="Certificado Trabalhando com Ambientes no Microsoft Copilot Studio" class="certificate-img" loading="lazy">
+            </a>
+            <p>Trabalhando com Ambientes no Microsoft Copilot Studio</p>
+            <a href="https://drive.google.com/open?id=1WK0xSDwvA-YTnWBif-C_EpEZftbvW8RG&amp;usp=drive_copy" class="btn-ghost btn-sm" target="_blank" rel="noopener">Ver no Google Drive</a>
+          </div>
         </div>
-      
-      
-  </section>
-  
+
+        <div class="more-cta" data-aos="fade-up">
+          <p>Para mais certificados, acesse meu Drive.</p>
+          <a href="https://drive.google.com/drive/folders/1K7OHnc16qL06YRMtcn2TOxijVz6Kyvxh" class="btn-neon" target="_blank" rel="noopener"><i class="bi bi-google"></i> Google Drive</a>
+        </div>
+      </div>
+    </section><!-- /Certificates Section -->
+
     <!-- Faq Section -->
-    <section id="faq" class="faq section light-background">
+    <section id="faq" class="faq section">
+      <div class="grid-bg"></div>
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Perguntas Frequentes</h2>
-        <p>Quando pensei em migrar para área de TI achava que era um bixo de sete cabeças, como não conhecia ninguém da área para tirar duvidas no começo, tive que pesquisar em dobro. Estou listando seis perguntas que sempre me perguntam sobre a área de TI para ajudar quem está começando também.</p>
+        <span class="kicker">// 05 — Dúvidas</span>
+        <h2 class="glitch">Perguntas Frequentes</h2>
+        <p>Quando pensei em migrar para área de TI achava que era um bicho de sete cabeças, como não conhecia ninguém da área para tirar dúvidas no começo, tive que pesquisar em dobro. Estou listando onze perguntas que sempre me perguntam sobre a área de TI para ajudar quem está começando também.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -365,7 +604,7 @@
               <div class="faq-item">
                 <h3>Qual a melhor área para começar em TI?</h3>
                 <div class="faq-content">
-                  <p> O ideal é escolher uma área que se alinhe com seus interesses e habilidades. Por exemplo, se você gosta de criar e construir, o desenvolvimento web pode ser uma boa escolha. Se você é mais analítico, análise de dados pode ser mais interessante.</p>
+                  <p>O ideal é escolher uma área que se alinhe com seus interesses e habilidades. Por exemplo, se você gosta de criar e construir, o desenvolvimento web pode ser uma boa escolha. Se você é mais analítico, análise de dados pode ser mais interessante.</p>
                 </div>
                 <i class="faq-toggle bi bi-chevron-right"></i>
               </div><!-- End Faq item-->
@@ -394,6 +633,46 @@
                 <i class="faq-toggle bi bi-chevron-right"></i>
               </div><!-- End Faq item-->
 
+              <div class="faq-item">
+                <h3>O que faz um profissional de automação?</h3>
+                <div class="faq-content">
+                  <p>Ele encontra tarefas repetitivas, como copiar dados entre sistemas, montar relatórios ou enviar e-mails de rotina, e cria robôs ou scripts que fazem isso sozinhos. Mas o trabalho não termina quando o robô fica pronto: é preciso tratar erros, registrar logs, monitorar se tudo rodou e conversar com as áreas que usam o processo. Por isso, entender o negócio é tão importante quanto saber a ferramenta.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Preciso saber programar para trabalhar com automação?</h3>
+                <div class="faq-content">
+                  <p>Para começar, não. Ferramentas low-code como Power Automate, Automation Anywhere e n8n permitem criar fluxos arrastando blocos. Com o tempo, porém, programar faz muita diferença: com Python você resolve casos que essas ferramentas não alcançam, cria integrações com APIs e entende melhor o que acontece por trás dos blocos. O caminho que funcionou para mim foi usar as duas coisas juntas.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Qual a diferença entre RPA e automação com Python?</h3>
+                <div class="faq-content">
+                  <p>O RPA imita o que uma pessoa faz na tela: clica, digita e navega entre sistemas, o que é ótimo quando não existe API. A automação com Python costuma trabalhar "por baixo", lendo bancos de dados, chamando APIs e processando arquivos, o que é mais rápido e estável. Na prática, as empresas usam as duas, e saber quando escolher cada uma é uma habilidade valiosa.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Como montar um portfólio sem experiência na área?</h3>
+                <div class="faq-content">
+                  <p>Resolva problemas reais, mesmo que pequenos: automatize uma planilha que você usa, crie um painel com dados públicos ou um bot simples. Publique tudo no GitHub com um README explicando o problema, a solução e como rodar o projeto. Desafios de bootcamps também contam, e um projeto bem documentado vale mais do que vários pela metade.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Vale a pena tirar certificações?</h3>
+                <div class="faq-content">
+                  <p>Vale, principalmente quando a certificação aparece nas vagas que você quer, como as da Microsoft ou da Automation Anywhere. Ela organiza o estudo e ajuda a passar na triagem dos recrutadores. Mas certificação sozinha não segura uma entrevista: o ideal é juntar cada uma com um projeto prático que mostre que você sabe aplicar o que estudou.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
             </div>
 
           </div><!-- End Faq Column-->
@@ -405,81 +684,74 @@
     </section><!-- /Faq Section -->
 
     <!-- Contact Section -->
-    <section id="contact" class="contact section">
+    <section id="contact" class="contact section section-violet">
+      <div class="grid-bg"></div>
+      <div class="glow-blob blob-3"></div>
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>CONTATOS</h2>
+        <span class="kicker">// 06 — Conexão</span>
+        <h2 class="glitch">Contatos</h2>
         <p>Vamos fazer networking e realizar projetos open source, entra em contato comigo!</p>
       </div><!-- End Section Title -->
 
-        <div class="row gy-4">
+      <div class="container">
+        <div class="row gy-4 justify-content-center">
 
-          <div class="col-lg-4">
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-4 col-md-6">
+            <a class="info-item" href="https://github.com/leopxz" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="100">
               <i class="bi bi-github"></i>
               <div>
-                <h3>Github</h3><br>
-                <p><a href="https://github.com/leopxz" target="_blank">Conheça meus projetos.</a></p></h3>
+                <h3>GitHub</h3>
+                <p>Conheça meus projetos.</p>
               </div>
-            </div><!-- End Info Item -->
+            </a>
+          </div><!-- End Info Item -->
 
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+          <div class="col-lg-4 col-md-6">
+            <a class="info-item" href="https://www.linkedin.com/in/leonardo-paix%C3%A3o-4b9582133/" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="200">
               <i class="bi bi-linkedin"></i>
               <div>
-                <h3>Linkedin</h3>
-                <p><a href="https://www.linkedin.com/in/leonardo-paix%C3%A3o-4b9582133/" target="_blank">Conecte-se comigo.</a></p></h3>
+                <h3>LinkedIn</h3>
+                <p>Conecte-se comigo.</p>
               </div>
-            </div><!-- End Info Item -->
+            </a>
+          </div><!-- End Info Item -->
 
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
-              <i class="bi bi-envelope flex-shrink-0"></i>
+          <div class="col-lg-4 col-md-6">
+            <a class="info-item" href="mailto:pxleonarddo@gmail.com" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-envelope"></i>
               <div>
-                <h3>Email <a href="mailto:pxleonarddo@gmail.com"></h3>
-                  <p>pxleonarddo@gmail.com</p>
+                <h3>Email</h3>
+                <p>pxleonarddo@gmail.com</p>
               </div>
-            </div><!-- End Info Item -->
-
-          </div>
-
-
-              </div>
-            </form>
-          </div><!-- End Contact Form -->
+            </a>
+          </div><!-- End Info Item -->
 
         </div>
-
       </div>
 
     </section><!-- /Contact Section -->
 
   </main>
 
-  <footer id="footer" class="footer light-background">
-    <div class="container copyright text-center mt-4">
+  <footer id="footer" class="footer">
+    <div class="container copyright text-center">
       <div class="credits">
-      
-        <p>© Copyright Designed by Leonardo Paixão , All Rights Reserved.</p>
+        <p>© Copyright Designed by Leonardo Paixão, All Rights Reserved.</p>
       </div>
     </div>
-
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Voltar ao topo"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
